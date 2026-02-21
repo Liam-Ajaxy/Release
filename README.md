@@ -64,7 +64,7 @@ Windows protected your PC
 1. Click **"More info"**
 2. Click **"Run anyway"**
 
-*The app is not code-signed due to certificate costs ($300+/year)*
+*The app is not code-signed*
 
 ## 🐛 Issues & Support
 
